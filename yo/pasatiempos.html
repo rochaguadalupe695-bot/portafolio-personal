@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pasatiempos | Mi Sitio Personal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header-main">
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="peliculas.html">Películas</a>
+            <a href="musica.html">Música</a>
+            <a href="familia.html">Familia</a>
+            <a href="pasatiempos.html" class="active">Pasatiempos</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="container">
+            <h1>Mis Pasatiempos</h1>
+            <p>En mi tiempo libre, disfruto hacer varias cosas.</p>
+
+            <ul>
+                <li>
+                    Videojuegos
+                    <ul>
+                        <li>Juegos de accion como el "mortal kombat"</li>
+                        <li>Aventuras de mundo abierto como Minecraft</li>
+                    </ul>
+                </li>
+                <li>
+                    Deportes
+                    <ul>
+                        <li>Practico Futbol</li>
+                        <li>Me gusta ver igual el fut y basquetbol</li>
+                    </ul>
+                </li>
+                <li>Lectura</li>
+            </ul>
+
+            <div class="header-background">
+                <h1>"El tiempo que disfrutas perdiéndolo, no es tiempo perdido."</h1>
+            </div>
+
+            <section>
+                 <h2>Mapa de Imágenes</h2>
+                 <p>Haz clic en una de las dos mitades de la imagen:</p>
+                 <img src="img/mk.jpg" alt="Mapa de pasatiempos" usemap="#hobbiesmap" width="500">
+                 <map name="hobbiesmap">
+                   <area shape="rect" coords="0,0,250,500" alt="Libros" href="https://booknet.com/es/" title="Libros y Lectura">
+                   <area shape="rect" coords="251,0,500,500" alt="Control" href="https://www.videojuegos.com/" title="Videojuegos">
+                 </map>
+            </section>
+            
+            <section class="border-image-section">
+                <h2>Una fotito en el gym</h2>
+                <p>Fotito todo que ver</p>
+                <img src="img/gym.jpeg" alt="Foto de mi jugando Futbol" width="200" class="transformed-img img-translate">
+            </section>
+
+        </div>
+    </main>
+
+</body>
+</html>
